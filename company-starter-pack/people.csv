@@ -1,0 +1,75 @@
+name,role,team,location,importance,notes
+John Cox,CEO,Management,Melbourne,2,
+Craig,CTO,Management,Sydney,2,Key technical decision maker
+Anthea,CFO,Management,Melbourne,1,
+
+Vincent Lin,CP Ops,Management,Sydney,1,Reporting line
+Eugene,CNP Ops,Management,Melbourne,1,
+Luke,HR,Management,Sydney,0,
+Hugh McKinn,Strategy,Management,Sydney,0,
+Stephen Kells,Head of CNP,Management,Melbourne,1,
+David O'Donohue,Head of CP,Management,,1,
+
+Ranjit,CNP DBA,Key People,,1,
+Ed,Linkly DBA,Key People,,0,
+Tom Smith,CP Oracle,Key People,Sydney,1,
+Ben Squire,Orbit,Key People,Sydney,1,Craig’s right hand
+Nick Gordon,Main IT,Key People,,1,
+
+George Smith,Lead,CP Legacy Support,Sydney,0,
+Bilakis,Support Tech,CP Legacy Support,Sydney,0,
+Roselle,Support Tech,CP Legacy Support,Sydney,0,
+
+Eugene,Manager,CNP Ops,Melbourne,1,
+Ethan,Engineer,CNP Ops,Melbourne,0,
+Frank Foo,Ops Engineer,CNP Ops,Melbourne,0,
+Pat Akrami,Senior Ops Engineer,CNP Ops,Melbourne,1,Go-to person
+Robert Jacob,Ops Engineer,CNP Ops,Melbourne,0,
+Yao Feng,Ops Engineer,CNP Ops,Melbourne,0,
+
+Ed Hasling,Lead,CNP Devs,Melbourne,1,SQL heavy
+Maroun Harika,Software Engineer,CNP Devs,Melbourne,0,
+Abhishek Mishra,Software Engineer,CNP Devs,Melbourne,0,
+Ania,Software Engineer,CNP Devs,Melbourne,0,
+
+Lucas,Architect,Architecture,Melbourne,1,
+Louie Liu,Network Engineer,Architecture,,0,
+
+Stuart White,Lead,CNP Support,Melbourne,1,
+Paul Smarelli,Customer Support Manager,CNP Support,Melbourne,1,Zendesk
+Saranya,Senior Support Tech,CNP Support,Melbourne,0,
+Smith,Support Tech,CNP Support,Melbourne,0,
+Alex Lacey,Support,CNP Support,,0,
+Gwen Cabangan,Support,CNP Support,,0,
+Sean Ripper,Support,CNP Support,,0,
+
+Stephen Kells,Head of CNP,Strategy,Melbourne,1,
+Alex,Strategy Analyst,Strategy,,0,
+Tonven,Product Manager,Strategy,,0,
+Quoc,Product Manager,Strategy,,0,7+ years
+Tom Jacob,Group Manager,Strategy,,1,
+
+David Walen,QA Lead,QA CP,Sydney,1,
+
+Jeff Ferguson,Product Manager,Orbit,Sydney,1,Interactive
+Bryan Valenzi,API Engineer,Orbit,Sydney,0,
+Imran Biglari,Senior Software Engineer,Orbit,Sydney,1,Main Orbit guy
+Pieter Deur,Software Engineer,Orbit,Sydney,0,
+
+Libby Clarke Bell,BA,Orbit Support,Sydney,1,TMS SME
+Craig Verren,BA,Orbit Support,Sydney,0,
+
+Daniel,Head of Security,Security,Sydney,2,
+Vivek Kumar,Security Analyst,Security,Melbourne,0,
+Paulomi Chakraborty,Security Analyst,Security,Sydney,0,
+Ben Fontan,Security Analyst,Security,Sydney,0,
+
+Gaurav Verma,Senior Ops Engineer,CP Ops,Melbourne,1,Patroni & Postgres
+James Burgess,Senior Ops Engineer,CP Ops,Sydney,0,
+Andrew Brown,Ops Engineer,CP Ops,Melbourne,0,
+Ryan Davies,System Engineer,CP Ops,Sydney,0,
+Manvi Desai,System Engineer,CP Ops,Auckland,0,
+Dave Peddock,DevOps Engineer,CP Ops,Melbourne,0,
+Sheila Aluga,BA,CP Ops,Melbourne,0,
+Imran Ahmad,Ops Engineer,CP Ops,Melbourne,0,
+Robert Whitlock,Dev Ops Engineer,CP Ops,,1,
